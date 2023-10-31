@@ -15,6 +15,11 @@ This deep learning based denoiser requires a two step training process. First, t
 
 #### Usage
 
+*Run module*
+```bash
+python -m ophys_etl.modules.denoising.fine_tuning --input_json <path_to_input_json>
+```
+
 *View module input schema*
 
 ```bash
@@ -96,6 +101,12 @@ python -m ophys_etl.modules.denoising.fine_tuning --help
 
 ### Inference
 
+*Run module*
+
+```bash
+python -m ophys_etl.modules.denoising.inference --input_json <path_to_input_json>
+```
+
 *View module input schema*
 
 ```bash
@@ -134,18 +145,18 @@ python -m ophys_etl.modules.denoising.inference --help
 
 ### Addendum
 
-We forked the main repository to make several improvements to deepinterpolation with regards to logging and optimizations.
+We forked the main repository to make several improvements to deepinterpolation with regard to logging and optimizations.
 
-[Forked deepinterpolation repository](https://github.com/AllenInstitute/deepinterpolation_ai_internal/tree/8fdfa16f8aa9aedd0da15dd3425bd31dba0f3d45)
+[Forked repo](https://github.com/AllenInstitute/deepinterpolation_ai_internal/tree/8fdfa16f8aa9aedd0da15dd3425bd31dba0f3d45)
 
-[Main repository](https://github.com/AllenInstitute/deepinterpolation)
+[Main repo](https://github.com/AllenInstitute/deepinterpolation)
 
-**Change log (between forked and main)**  
+**Change log**  
 - Performance optimizations
   - Cache input movie with MovieJSONGenerator
   - The data cache for the input movie is shared between the train and test generator objects instead of caching twice
-  - 2D slicing when generating batch input instead of running through an inefficient for loop
-- Separate logging of train and validation by keras. This helps determine performance bottlenecks during training
+  - 2D slicing with MovieJSONGenerator when generating a batch input instead of running through an inefficient for loop
+- Separate logging of train and validation by Keras. This helps determine performance bottlenecks during training
 - Bugfix with marshmallow schema validator
 - Unpin argschema in requirements
 
