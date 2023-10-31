@@ -1,5 +1,3 @@
-# Ophys Segmentation Workflow
-
 TODO: Add flowchart of segmentation steps with table of params for each module  
 Denoising (fine tuning -> inference) -> segmentation and postprocess -> ROI TP/FP Classifier (generate artifacts -> labeling -> training -> inference)
 ## Denoising - Deep Interpolation
