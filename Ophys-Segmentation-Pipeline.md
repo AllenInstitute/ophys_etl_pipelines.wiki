@@ -4,9 +4,9 @@ TODO: Add flowchart of segmentation steps with table of params for each module
 Denoising (fine tuning -> inference) -> segmentation and postprocess -> ROI TP/FP Classifier (generate artifacts -> labeling -> training -> inference)
 ## Denoising - Deep Interpolation
 
-Deep Interpolation is an initial denoising step that reduces the false negatives when using Suite2P segmentation
+Deep Interpolation is an initial denoising step that improves recall with [suite2p segmentation](https://github.com/AllenInstitute/ophys_etl_pipelines/wiki/Ophys-Segmentation-Pipeline#suite2p-segmentation)
+![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/257631d4-7fbc-49c9-8000-ffdf6b921957)
 
-![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/1d076f0a-6e1b-43d3-a5c3-e64f4cb42c35)
 ***Green:** true positives*
 ***Red:** false positives*
 ***Cyan:** false negatives*
@@ -155,14 +155,11 @@ We forked the main repository to make several improvements to deepinterpolation 
 
 ### Segmentation
 
-Segmentation is a heuristic based method that comprises of:
+Segmentation is performed with [suite2p's sparsery module](https://suite2p.readthedocs.io/en/latest/api/suite2p.detection.html#suite2p.detection.sparsedetect.sparsery)
 
-1. high pass filtering
-   - `suite2p_args.high_pass` (default=100) size in pixels of the size of a Butterworth filter used for high pass
-2. thresholding
-   - `suite2p_args.threshold_scaling` (default=0.75)
-3. distance transform
-4. watershed
+The `threshold_scaling` parameter was optimized ad hoc for the SSF datasets by lowering the threshold such that the recall was maximized but not lowered excessively to result in excessive false positives. This value may need to be optimized ad hoc for new datasets (such as mFISH learning). 
+
+The defaults for all other parameters were used. 
 
 The resultant ROIs are further postprocessed with the following:
 
