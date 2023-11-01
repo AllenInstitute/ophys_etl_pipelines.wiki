@@ -13,8 +13,6 @@ This deep learning based denoiser requires a two step training process. First, t
 
 ### Finetuning
 
-#### Usage
-
 *Run module*
 ```bash
 python -m ophys_etl.modules.denoising.fine_tuning --input_json <path_to_input_json>
