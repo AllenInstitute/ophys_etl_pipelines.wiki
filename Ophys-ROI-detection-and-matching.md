@@ -215,3 +215,8 @@ python -m ophys_etl.modules.segment_postprocess --help
 ### Training
 
 ### Inference
+
+### NWAY Cell Matching
+
+See: https://github.com/AllenInstitute/ophys_nway_matching
+Detailed description of usage in the repo README with more details this wiki page: https://github.com/AllenInstitute/ophys_nway_matching/wiki
