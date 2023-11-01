@@ -180,6 +180,11 @@ The resultant ROIs are further postprocessed with the following:
 
 #### Usage
 
+*Run module*
+```bash
+python -m ophys_etl.modules.segment_postprocess --input_json <path_to_input_json>
+```
+
 *View module input schema*
 
 ```bash
