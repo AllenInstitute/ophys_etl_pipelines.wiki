@@ -206,18 +206,24 @@ python -m ophys_etl.modules.segment_postprocess --help
 
 ## ROI TP/FP Classifier
 
+This step is to filter out false positives from the suite2p segmentation step.
+Since suite2p's segmentation algorithm is optimized to be sensitive for high recall, there is an abundance of false positives.
 
-![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/54cdffd8-93b8-48b1-98ab-855a790eb1a6)
+![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/3d0b2693-50c5-4ba9-b7e3-3f230a4e9a42)
+
+### Overview of classifier
+
+The classifier uses an ImageNet CNN to classify ROIs as TP or FP that's been trained on human labels as ground truth.
+The ROIs are cropped and are processed to three representations, correlation projection, max projection, and mask. These are represented by the channels dimension of the CNN. 
+
+![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/7e222c3b-b1ae-4bd5-afba-467084238f1c)
+
+
+
 ### Generate artifacts
-![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/c1b8d5f5-1b8d-424b-91b4-dd290e86c0be)
+
 ### Labeling App
 
 ### Training
 
 ### Inference
-
-### NWAY Cell Matching
-
-See: https://github.com/AllenInstitute/ophys_nway_matching
-
-Detailed description of usage in the repo README with more details this wiki page: https://github.com/AllenInstitute/ophys_nway_matching/wiki
