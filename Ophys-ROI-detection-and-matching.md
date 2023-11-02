@@ -1,5 +1,6 @@
-TODO: Add flowchart of segmentation steps with table of params for each module  
-Denoising (fine tuning -> inference) -> segmentation and postprocess -> ROI TP/FP Classifier (generate artifacts -> labeling -> training -> inference)
+
+![ophys segmentation (1)](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/a17e51c0-28af-47b2-9dfe-33783b39ccdc)
+
 ## Denoising - Deep Interpolation
 
 Deep Interpolation is an initial denoising step that improves recall with [suite2p segmentation](https://github.com/AllenInstitute/ophys_etl_pipelines/wiki/Ophys-Segmentation-Pipeline#suite2p-segmentation)
