@@ -222,9 +222,63 @@ The ROIs are cropped and are processed to three representations, correlation pro
 
 ![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/7e222c3b-b1ae-4bd5-afba-467084238f1c)
 
+These artifacts consist of thumbnail crops of each ROI and are generated with two separate modules, `generate_correlation_projection_graph` and `generate_thumbnails`
 
+### Generate correlation projection graph
 
-### Generate artifacts
+*Run module*
+
+```bash
+python -m ophys_etl.segmentation.calculate_edges --input_json <path_to_input_json>
+```
+
+*View module input schema*
+
+```bash
+python -m ophys_etl.modules.segmentation.calculate_edges --help
+```
+
+<details>
+  <summary><b>Example Input JSON</b></summary>
+
+  ```json
+{
+  "video_path": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/DENOISING_INFERENCE/2023-10-28_11-10-16-834331/1307046775_denoised_video.h5",
+  "graph_output": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_CORRELATION_PROJECTION_GRAPH/2023-10-28_16-10-13-144253/1307046775_correlation_graph.pkl",
+  "attribute_name": "filtered_hnc_Gaussian",
+  "neighborhood_radius": 7,
+  "n_parallel_workers": 32
+}
+  ```
+</details>
+
+### Generate thumbnails
+
+*Run module*
+
+```bash
+python -m ophys_etl.segmentation.calculate_edges --input_json <path_to_input_json>
+```
+
+*View module input schema*
+
+```bash
+python -m ophys_etl.modules.segmentation.calculate_edges --help
+```
+
+<details>
+  <summary><b>Example Input JSON</b></summary>
+
+  ```json
+{
+  "video_path": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/DENOISING_INFERENCE/2023-10-28_11-10-16-834331/1307046775_denoised_video.h5",
+  "graph_output": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_CORRELATION_PROJECTION_GRAPH/2023-10-28_16-10-13-144253/1307046775_correlation_graph.pkl",
+  "attribute_name": "filtered_hnc_Gaussian",
+  "neighborhood_radius": 7,
+  "n_parallel_workers": 32
+}
+  ```
+</details>
 
 ### Labeling App
 
