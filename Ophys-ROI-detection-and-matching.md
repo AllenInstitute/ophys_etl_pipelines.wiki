@@ -1,5 +1,5 @@
 
-![ophys segmentation (1)](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/a17e51c0-28af-47b2-9dfe-33783b39ccdc)
+![ophys segmentation](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/06f8c3bc-63d6-4be0-acd1-7f3a8a3c4c44)
 
 ## Denoising - Deep Interpolation
 
