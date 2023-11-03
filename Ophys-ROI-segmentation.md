@@ -8,7 +8,7 @@ An example processed dataset can be found on Isilon at `/allen/programs/mindscop
 
 ## Denoising - Deep Interpolation
 
-Deep Interpolation is an initial denoising step that improves recall with [suite2p segmentation](https://github.com/AllenInstitute/ophys_etl_pipelines/wiki/Ophys-Segmentation-Pipeline#suite2p-segmentation)
+Deep Interpolation is an initial denoising step that improves recall with suite2p segmentation
 ![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/257631d4-7fbc-49c9-8000-ffdf6b921957)
 
 ***Green:** true positives*
