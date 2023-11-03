@@ -249,7 +249,7 @@ Since suite2p's segmentation algorithm is optimized to be sensitive for high rec
 
 ### Overview of classifier
 
-The classifier uses an ImageNet CNN to classify ROIs as TP or FP that's been trained on human labels as ground truth.
+The classifier uses an ImageNet CNN to classify ROIs as cell or not cell. The ground truth for training consists of scientist generated labels. 
 The ROIs are cropped and are processed to three representations, correlation projection, max projection, and mask. These are represented by the channels dimension of the 2D CNN. 
 
 ![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/7e222c3b-b1ae-4bd5-afba-467084238f1c)
