@@ -1,3 +1,9 @@
+## Overview
+
+The Opyhs ROI Segmentation pipeline employs methods to improve the recall and precision of the suite2p sparsery segmentation algorithm. A denoising step is first added that improves the recall but leads poor precision. An ROI cell classifier takes human cell vs not cell labels to reduce false positives.
+The output of the segmentation is a list of ROIs in json format that contains the x, y coordinate of the upper right corner of the bounding box, the width and height, and a mask matrix. The classifier outputs the probability an ROI is a cell, and a boolean classification value whether this probability passed a set threshold. 
+
+An example processed dataset can be found on Isilon at `/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/`
 
 ![ophys_segmentation](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/fcf6056a-5e20-4da7-a269-42163897a00c)
 
@@ -97,6 +103,12 @@ python -m ophys_etl.modules.denoising.fine_tuning --help
   ```
   
 </details>
+
+*Module outputs*
+<details>
+  <summary><b>Example output JSON</b></summary>
+
+  ```json
 
 ### Inference
 
