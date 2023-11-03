@@ -246,8 +246,6 @@ Since suite2p's segmentation algorithm is optimized to be sensitive for high rec
 
 ![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/3d0b2693-50c5-4ba9-b7e3-3f230a4e9a42)
 
-### Overview of classifier
-
 The classifier uses an ImageNet CNN to classify ROIs as cell or not cell.
 
 The input to the CNN is a 128x128x3 image representing each ROI cropped in three representations, correlation projection, max projection, and mask. These are represented by the channels dimension of the 2D CNN. These are generated with two modules, `generate_correlation_projection_graph` and `generate_thumbnails`.
