@@ -345,13 +345,15 @@ The frontend code is in the `client` dir and the main app code is in `app.js`.
 
 ### Training
 
-Training is performed with DeepCell
+Training is performed with DeepCell https://github.com/AllenInstitute/DeepCell
 
 *Run module*
 
 ```bash
 python -m deepcell.cli.modules.cloud.train --input_json
 ```
+
+This will run training using sagemaker. It also makes uses of MLFlow for logging. The URL for that can be provided on request. It does kfold CV and launches a job per fold in parallel. All inputs/outputs are logged to sagemaker and stored on s3. 
 
 *View module input schema*
 
