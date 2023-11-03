@@ -244,7 +244,9 @@ python -m ophys_etl.modules.segment_postprocess --help
 This step is to filter out false positives from the suite2p segmentation step.
 Since suite2p's segmentation algorithm is optimized to be sensitive for high recall, there is an abundance of false positives.
 
-![image](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/3d0b2693-50c5-4ba9-b7e3-3f230a4e9a42)
+Example original suite2p predictions on left and classified predictions on right for a selected set of regions in a FOV
+![Screenshot 2023-11-03 at 4 19 20 PM](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/5454341/288b85f0-8c5f-43e1-9f37-030424c341ef)
+
 
 The classifier uses an ImageNet CNN to classify ROIs as cell or not cell.
 
