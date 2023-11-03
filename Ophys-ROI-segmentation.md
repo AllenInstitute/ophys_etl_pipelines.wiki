@@ -341,7 +341,7 @@ This will launch a user-configured number of workers for the web server (uses gu
 
 **frontend**
 
-The frontend code is in the `client` dir and the main app code is in `app.py`. 
+The frontend code is in the `client` dir and the main app code is in `app.js`. 
 
 ### Training
 
