@@ -24,4 +24,3 @@ https://alleninstitute-brainscience.atlassian.net/browse/PSB-83?focusedCommentId
 
 ## Planned changes
 1. [parallelize neuropil subtraction main loop](https://alleninstitute-brainscience.atlassian.net/browse/PSB-229?atlOrigin=eyJpIjoiMDE4NTQ1MGIwNmU0NGU0Mzk0YzMwN2M1ZTU0NTliMDAiLCJwIjoiaiJ9)
-2. 
