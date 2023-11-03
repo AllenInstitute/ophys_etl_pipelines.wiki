@@ -19,6 +19,8 @@ This deep learning based denoiser requires a two step training process. First, t
 
 ### Finetuning
 
+This module takes a pre-trained model and fine tunes it on the movie to be denoised. A previous model trained on an ensemble of SSF datasets can be found on Isilon at `/allen/programs/mindscope/workgroups/surround/denoising_labeling_2022/ensemble_output/ensemble_ssf_model_even_smaller_validation_mean_squared_error-0120-0.9622.h5`
+
 *Run module*
 ```bash
 python -m ophys_etl.modules.denoising.fine_tuning --input_json <path_to_input_json>
@@ -326,6 +328,21 @@ python -m ophys_etl.modules.segmentation.calculate_edges --help
 ### Labeling App
 
 ### Training
+
+Training is performed with DeepCell
+
+*Run module*
+
+```bash
+python -m deepcell.cli.modules.cloud.train --input_json
+```
+
+*View module input schema*
+
+```bash
+python -m deepcell.cli.modules.cloud.train --help
+```
+
 
 ### Inference
 
