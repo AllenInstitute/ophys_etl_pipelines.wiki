@@ -16,11 +16,11 @@ Deep Interpolation is an initial denoising step that improves recall with suite2
 ***Red:** false positives*
 ***Cyan:** false negatives*
 
-This deep learning based denoiser requires a two step training process. First, the model is trained on a large repository of movies (pretrained model is available). Next, the model is fine tuned on the movie to be denoised. Finally, the denoised movie is outputted from the model inference.
+This deep learning based denoiser requires a two step training process. First, the model is trained on a large repository of videos (pretrained model is available). Next, the model is fine tuned on the video to be denoised. Finally, the denoised video is outputted from the model inference.
 
 ### Finetuning
 
-This module takes a pre-trained model and fine tunes it on the movie to be denoised. A previous model trained on an ensemble of SSF datasets can be found on Isilon at `/allen/programs/mindscope/workgroups/surround/denoising_labeling_2022/ensemble_output/ensemble_ssf_model_even_smaller_validation_mean_squared_error-0120-0.9622.h5`
+This module takes a pre-trained model and fine tunes it on the video to be denoised. A previous model trained on an ensemble of SSF datasets can be found on Isilon at `/allen/programs/mindscope/workgroups/surround/denoising_labeling_2022/ensemble_output/ensemble_ssf_model_even_smaller_validation_mean_squared_error-0120-0.9622.h5`
 
 *Run module*
 ```bash
@@ -156,7 +156,7 @@ python -m ophys_etl.modules.denoising.inference --help
 </details>
 
 *Module outputs*
-1. denoised movie h5
+1. denoised video h5
 
 ### Addendum
 
@@ -168,8 +168,8 @@ We forked the main repository to make several improvements to deepinterpolation 
 
 **Change log**  
 - Performance optimizations
-  - Cache input movie with MovieJSONGenerator
-  - The data cache for the input movie is shared between the train and test generator objects instead of caching twice
+  - Cache input video with MovieJSONGenerator
+  - The data cache for the input video is shared between the train and test generator objects instead of caching twice
   - 2D slicing with MovieJSONGenerator when generating a batch input instead of running through an inefficient for loop
 - Separate logging of train and validation by Keras. This helps determine performance bottlenecks during training
 - Bugfix with marshmallow schema validator
