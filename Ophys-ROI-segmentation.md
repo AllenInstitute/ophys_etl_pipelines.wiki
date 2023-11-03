@@ -324,6 +324,25 @@ python -m ophys_etl.modules.segmentation.calculate_edges --help
 
 ### Labeling App
 
+**Backend**
+
+The backend uses flask. The primary endpoints are all in `src/server/cell_labeling_app/endpoints/endpoints.py`. The database schema are in `src/server/cell_labeling_app/database/schemas.py`
+
+The database currently lives at `cell-labeling-app-db-instance-1.cdxknown3r0n.us-west-2.rds.amazonaws.com` (credentials can be obtained through AWS RDS)
+
+The steps for creating a labeling job are as follows:
+
+1. generate inputs to the app for labeling. The script to do that is `ophys_etl.modules.roi_cell_classifier.computer_labeler_artifacts`. This script basically takes in several inputs required for labeling and puts them in a single H5 file. The video is downsampled to load quicker.
+2. populate a labeling job in the database. Use `cell_labeling_app.database.populate_labeling_job`. 
+3. register users if needed `scripts/register_users.py`
+4. Launch app using `cell_labeling_app.main`.
+
+This will launch a user-configured number of workers for the web server (uses gunicorn)
+
+**frontend**
+
+The frontend code is in the `client` dir and the main app code is in `app.py`. 
+
 ### Training
 
 Training is performed with DeepCell
