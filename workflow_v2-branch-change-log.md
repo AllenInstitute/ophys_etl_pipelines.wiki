@@ -23,4 +23,5 @@ See here for a comprehensive list of exclusion labels as well as the decisions t
 https://alleninstitute-brainscience.atlassian.net/browse/PSB-83?focusedCommentId=82922
 
 ## Planned changes
-1. parallelize neuropil correction
+1. [parallelize neuropil subtraction main loop](https://alleninstitute-brainscience.atlassian.net/browse/PSB-229?atlOrigin=eyJpIjoiMDE4NTQ1MGIwNmU0NGU0Mzk0YzMwN2M1ZTU0NTliMDAiLCJwIjoiaiJ9)
+2. 
