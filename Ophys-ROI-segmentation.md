@@ -240,7 +240,7 @@ python -m ophys_etl.modules.segment_postprocess --help
  - `max_correction_left`: maximum left shift of motion correction
  - `max_correction_right`: maximum right shift of motion correction
 
-## ROI TP/FP Classifier
+## ROI Cell Classifier
 
 This step is to filter out false positives from the suite2p segmentation step.
 Since suite2p's segmentation algorithm is optimized to be sensitive for high recall, there is an abundance of false positives.
