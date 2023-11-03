@@ -1,5 +1,5 @@
 
-![ophys segmentation](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/06f8c3bc-63d6-4be0-acd1-7f3a8a3c4c44)
+![ophys segmentation](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/e81b8280-571d-4e7e-9b2f-ed56cbea8979)
 
 ## Denoising - Deep Interpolation
 
@@ -229,7 +229,7 @@ These artifacts consist of thumbnail crops of each ROI and are generated with tw
 *Run module*
 
 ```bash
-python -m ophys_etl.segmentation.calculate_edges --input_json <path_to_input_json>
+python -m ophys_etl.modulessegmentation.calculate_edges --input_json <path_to_input_json>
 ```
 
 *View module input schema*
@@ -257,7 +257,7 @@ python -m ophys_etl.modules.segmentation.calculate_edges --help
 *Run module*
 
 ```bash
-python -m ophys_etl.segmentation.calculate_edges --input_json <path_to_input_json>
+python -m ophys_etl.modules.segmentation.calculate_edges --input_json <path_to_input_json>
 ```
 
 *View module input schema*
@@ -285,3 +285,54 @@ python -m ophys_etl.modules.segmentation.calculate_edges --help
 ### Training
 
 ### Inference
+
+*Run module*
+
+```bash
+python -m ophys_etl.modules.classifier_inference --input_json <path_to_input_json>
+```
+
+*View module input schema*
+
+```bash
+python -m ophys_etl.modules.classifier_inference --help
+```
+
+<details>
+  <summary><b>Example Input JSON (Truncated with 2 ROIs)</b></summary>
+
+  ```json
+[
+  {
+    "experiment_id": 1307046775,
+    "roi_id": "163244",
+    "channel_order": [
+      "CORRELATION_PROJECTION",
+      "MAX_PROJECTION",
+      "MASK"
+    ],
+    "channel_path_map": {
+      "CORRELATION_PROJECTION": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/correlation_1307046775_163244.png",
+      "MAX_PROJECTION": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/max_1307046775_163244.png",
+      "MASK": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/mask_1307046775_163244.png"
+    },
+    "label": null
+  },
+  {
+    "experiment_id": 1307046775,
+    "roi_id": "163358",
+    "channel_order": [
+      "CORRELATION_PROJECTION",
+      "MAX_PROJECTION",
+      "MASK"
+    ],
+    "channel_path_map": {
+      "CORRELATION_PROJECTION": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/correlation_1307046775_163358.png",
+      "MAX_PROJECTION": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/max_1307046775_163358.png",
+      "MASK": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/mask_1307046775_163358.png"
+    },
+    "label": null
+  }
+]
+  ```
+</details>
