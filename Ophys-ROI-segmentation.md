@@ -345,6 +345,8 @@ This will launch a user-configured number of workers for the web server (uses gu
 
 The frontend code is in the `client` dir and the main app code is in `app.js`. 
 
+A currently running app can be found at http://ec2-34-211-120-165.us-west-2.compute.amazonaws.com/
+
 ### Training
 
 Training is performed with DeepCell https://github.com/AllenInstitute/DeepCell
