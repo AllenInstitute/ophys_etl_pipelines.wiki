@@ -347,7 +347,13 @@ The frontend code is in the `client` dir and the main app code is in `app.js`.
 
 Training is performed with DeepCell https://github.com/AllenInstitute/DeepCell
 
+An example notebook to train/evaluate the model [here](https://github.com/AllenInstitute/DeepCell/blob/master/scripts/notebooks/train.ipynb)
+
+Labels can be obtained via `deepcell.cli.modules.create_dataset.construct_dataset` where the cell labeling app host is `ec2-34-211-120-165.us-west-2.compute.amazonaws.com`
+
 *Run module*
+
+The preferred way to train in production is using the cloud api since it efficiently trains folds in parallel and logs everything to sagemaker as well as logs to mlflow.
 
 ```bash
 python -m deepcell.cli.modules.cloud.train --input_json
