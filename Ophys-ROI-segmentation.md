@@ -407,7 +407,7 @@ python -m deepcell.cli.modules.cloud.train --help
 *Run module*
 
 ```bash
-python -m ophys_etl.modules.classifier_inference --input_json <path_to_input_json>
+python -m deepcell.cli.modules.inference --input_json <path_to_input_json>
 ```
 
 *View module input schema*
@@ -420,38 +420,19 @@ python -m ophys_etl.modules.classifier_inference --help
   <summary><b>Example Input JSON (Truncated with 2 ROIs)</b></summary>
 
   ```json
-[
-  {
-    "experiment_id": 1307046775,
-    "roi_id": "163244",
-    "channel_order": [
-      "CORRELATION_PROJECTION",
-      "MAX_PROJECTION",
-      "MASK"
-    ],
-    "channel_path_map": {
-      "CORRELATION_PROJECTION": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/correlation_1307046775_163244.png",
-      "MAX_PROJECTION": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/max_1307046775_163244.png",
-      "MASK": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/mask_1307046775_163244.png"
+{
+    "model_inputs_paths": <path to model inputs>,
+    "model_params": {
+        "use_pretrained_model": true,
+        "model_architecture": "vgg11_bn",
+        "truncate_to_layer": 22
     },
-    "label": null
-  },
-  {
-    "experiment_id": 1307046775,
-    "roi_id": "163358",
-    "channel_order": [
-      "CORRELATION_PROJECTION",
-      "MAX_PROJECTION",
-      "MASK"
-    ],
-    "channel_path_map": {
-      "CORRELATION_PROJECTION": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/correlation_1307046775_163358.png",
-      "MAX_PROJECTION": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/max_1307046775_163358.png",
-      "MASK": "/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/ROI_CLASSIFICATION_GENERATE_THUMBNAILS/2023-10-28_17-10-26-596409/thumbnails/mask_1307046775_163358.png"
-    },
-    "label": null
-  }
-]
+    "model_load_path": <path to model checkpoints>,
+    "save_path": <where to write outputs>
+    "mode": "production",
+    "experiment_id": "1234",
+    "classification_threshold": 0.5
+}
   ```
 </details>
 
