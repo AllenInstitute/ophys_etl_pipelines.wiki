@@ -4,7 +4,7 @@ The Opyhs ROI Segmentation pipeline employs methods to improve the recall and pr
 
 An example processed dataset can be found on Isilon at `/allen/programs/mindscope/production/informatics/ophys_processing/specimen_1286077606/session_1306855381/experiment_1307046775/`
 
-![ophys_segmentation](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/f75d2d8b-6e42-442d-8d27-5b7a582a9369)
+![ophys segmentation](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/10882060/8afb08b9-9e84-4456-876c-a77139fc9587)
 
 ## Denoising - Deep Interpolation
 
