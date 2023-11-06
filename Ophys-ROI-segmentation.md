@@ -431,3 +431,8 @@ python -m ophys_etl.modules.classifier_inference --help
  - `experiment_id`
  - `y_score`: probability of cell by classifier
  - `y_pred`: boolean classification (y_pred > classification_threshold)
+
+## NWAY Cell Matching
+Code for matching cells across experiments in a container is found in a separate repo: https://github.com/AllenInstitute/ophys_nway_matching
+
+A summary of the algorithm and break down of the input json for the module can be found here: https://github.com/AllenInstitute/ophys_nway_matching/wiki/Schema-overview.
