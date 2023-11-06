@@ -336,7 +336,7 @@ The database currently lives at `cell-labeling-app-db-instance-1.cdxknown3r0n.us
 
 The steps for creating a labeling job are as follows:
 
-1. generate inputs to the app for labeling. The script to do that is `ophys_etl.modules.roi_cell_classifier.computer_labeler_artifacts`. This script basically takes in several inputs required for labeling and puts them in a single H5 file. The video is downsampled to load quicker.
+1. generate inputs to the app for labeling. The script to do that is `ophys_etl.modules.roi_cell_classifier.computer_labeler_artifacts`. This script basically takes in several inputs required for labeling and puts them in a single H5 file. The video is downsampled to load quicker. Artifacts at `s3://prod.cell-labeling-app.alleninstitute.org/learning_mfish/`, which have been pulled down to the ec2 instance in an EBS.
 2. populate a labeling job in the database. Use `cell_labeling_app.database.populate_labeling_job`. 
 3. register users if needed `scripts/register_users.py`
 4. Launch app using `cell_labeling_app.main`.
