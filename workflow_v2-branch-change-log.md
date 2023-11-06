@@ -15,7 +15,7 @@ a. include logic to ensure any empty ROI is removed
 a. remove code dependent on the package FastLZero so it does not need to be imported. Reduplicate the code in the codebase. This is to fix import issues with that package.  
 1. modified motion border check to not flag ROIs that are touching the border. The previous logic flagged ROIs that were touching the right or bottom borders but not the top or left borders.
 
-For deeper detail, see [this PR on main](https://github.com/AllenInstitute/ophys_etl_pipelines/pull/569), comparing the code in `modules` to that in main.
+For deeper detail, see [this PR on main](https://github.com/AllenInstitute/ophys_etl_pipelines/pull/569). Only look at the comparisons of the code in the `modules` directory.
 
 ## Exclusion label updates
 Several exclusion labels were deprecated since they are detected by the classifier or are handled by the segmentation. 
