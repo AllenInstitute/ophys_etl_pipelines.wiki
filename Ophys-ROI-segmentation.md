@@ -326,6 +326,8 @@ python -m ophys_etl.modules.segmentation.calculate_edges --help
 
 ### Labeling App
 
+https://github.com/AllenInstitute/cell_labeling_app
+
 **Backend**
 
 The backend uses flask. The primary endpoints are all in `src/server/cell_labeling_app/endpoints/endpoints.py`. The database schema are in `src/server/cell_labeling_app/database/schemas.py`
