@@ -417,7 +417,7 @@ python -m ophys_etl.modules.classifier_inference --help
 ```
 
 <details>
-  <summary><b>Example Input JSON (Truncated with 2 ROIs)</b></summary>
+  <summary><b>Example Input JSON</b></summary>
 
   ```json
 {
