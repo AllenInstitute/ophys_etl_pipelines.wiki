@@ -372,7 +372,35 @@ This will run training using sagemaker. It also makes uses of MLFlow for logging
 ```bash
 python -m deepcell.cli.modules.cloud.train --help
 ```
+<details>
+  <summary><b>Example Input JSON</b></summary>
 
+  ```json
+{
+  "log_level": "INFO",
+  "s3_params": {
+    "bucket_name": "dev.deepcell.alleninstitute.org"
+  },
+  "train_params": {
+    "model_inputs_path": "/home/ec2-user/SageMaker/train_model_inputs_103023_only_learning_mfish.json",
+    "model_load_path": "/home/ec2-user/SageMaker/ssf_baseline_checkpoints",
+    "model_params": {
+      "truncate_to_layer": 22,
+      "freeze_to_layer": 8
+    },
+    "optimization_params": {
+      "learning_rate": 1e-4
+    },
+    "n_folds": 5,
+    "tracking_params": {
+      "mlflow_server_uri": "http://mlflo-mlflo-16mqjx084gpy-1597208273.us-west-2.elb.amazonaws.com/",
+      "mlflow_experiment_name": "learning_mfish_cell_classifier"
+    }
+  },
+  "instance_type": "ml.p3.2xlarge"
+}
+```
+</details>
 
 ### Inference
 
