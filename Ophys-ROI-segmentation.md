@@ -404,7 +404,8 @@ python -m deepcell.cli.modules.cloud.train --help
 
 *Module output*
 
-Model weights stored in s3 and tracked by sagemaker
+Model weights stored in s3 and tracked by sagemaker.
+Model performance metrics tracked by MLFlow.
 
 ### Inference
 
