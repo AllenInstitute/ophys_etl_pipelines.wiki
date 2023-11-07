@@ -402,6 +402,10 @@ python -m deepcell.cli.modules.cloud.train --help
 ```
 </details>
 
+*Module output*
+
+Model weights stored in s3 and tracked by sagemaker
+
 ### Inference
 
 *Run module*
