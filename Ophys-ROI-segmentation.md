@@ -413,7 +413,7 @@ python -m deepcell.cli.modules.inference --input_json <path_to_input_json>
 *View module input schema*
 
 ```bash
-python -m ophys_etl.modules.classifier_inference --help
+python -m deepcell.cli.modules.inference --help
 ```
 
 <details>
