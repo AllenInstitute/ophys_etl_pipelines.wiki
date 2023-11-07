@@ -420,6 +420,9 @@ Model weights:
 Logs:
 ![Screenshot 2023-11-07 at 3 33 22 PM](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/5454341/a5d2e4be-22d0-49f0-a23d-b6fd527a10fb)
 
+Performance metrics tracked in MLFlow
+![Screenshot 2023-11-07 at 3 34 28 PM](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/5454341/d0f93865-68b4-4bda-8e0d-9599f7de8c9a)
+
 
 ### Inference
 
