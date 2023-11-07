@@ -409,20 +409,25 @@ Model weights stored in s3 and tracked by sagemaker.
 Model performance metrics tracked by MLFlow.
 
 To access, find training job in sagemaker.
+
 ![Screenshot 2023-11-07 at 3 32 14 PM](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/5454341/c8b71f7d-3538-4fab-9950-57478c2df0d2)
 
 Input data logged:
+
 ![Screenshot 2023-11-07 at 3 32 52 PM](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/5454341/d434ede7-bdac-4340-80b5-efebdc7a865e)
 
 Model weights:
+
 ![Screenshot 2023-11-07 at 3 33 22 PM](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/5454341/40d9bc7e-f1a7-4ed7-a1e2-60c264a6b3a1)
 
 Logs:
+
 ![Screenshot 2023-11-07 at 3 33 40 PM](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/5454341/610eac21-181c-4e30-b592-3e2c2d674d17)
 
 
 
 Performance metrics tracked in MLFlow
+
 ![Screenshot 2023-11-07 at 3 34 28 PM](https://github.com/AllenInstitute/ophys_etl_pipelines/assets/5454341/d0f93865-68b4-4bda-8e0d-9599f7de8c9a)
 
 
