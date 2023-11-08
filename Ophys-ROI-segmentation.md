@@ -295,13 +295,13 @@ python -m ophys_etl.modules.segmentation.calculate_edges --help
 *Run module*
 
 ```bash
-python -m ophys_etl.modules.segmentation.calculate_edges --input_json <path_to_input_json>
+python -m ophys_etl.modules.roi_cell_classifier.computer_classifier_artifacts --input_json <path_to_input_json>
 ```
 
 *View module input schema*
 
 ```bash
-python -m ophys_etl.modules.segmentation.calculate_edges --help
+python -m ophys_etl.modules.roi_cell_classifier.computer_classifier_artifacts --help
 ```
 
 <details>
